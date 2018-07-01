@@ -51,4 +51,6 @@
 
 ## Архитектура проекта:
 
+![mvp](https://github.com/moevm/-gui-1h2018-41/blob/master/overview/mvp.png)
+![structure](https://github.com/moevm/-gui-1h2018-41/blob/master/overview/structure.png)
 
